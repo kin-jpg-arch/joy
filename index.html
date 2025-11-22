@@ -1,0 +1,85 @@
+<!-- PWA: /https://bsehovac.github.io/the-cube -->
+
+<div class="ui">
+
+  <div class="ui__background"></div>
+
+  <div class="ui__game"></div>
+
+  <div class="ui__texts">
+    <h1 class="text text--title">
+      <span>THE</span>
+      <span>큐브</span>
+    </h1>
+    <div class="text text--note">
+      두번 탭하여 시작하기
+    </div>
+    <div class="text text--timer">
+      0:00
+    </div>
+    <div class="text text--complete">
+      <span>완료!</span>
+    </div>
+    <div class="text text--best-time">
+      <icon trophy></icon>
+      <span>최고 기록!</span>
+    </div>
+  </div>
+
+  <div class="ui__prefs">
+    <range name="size" title="큐브 사이즈" list="2,3,4,5"></range>
+    <range name="flip" title="접기 유형" list="빠른&nbsp;,부드러운,튕기는"></range>
+    <range name="scramble" title="섞기 속도" list="20,25,30"></range>
+    <range name="fov" title="카메라 각도" list="정투상법,원근법"></range>
+    <range name="theme" title="색상 조합" list="큐브,하늘,먼지,위장,비"></range>
+  </div>
+
+  <div class="ui__theme">
+    <range name="hue" title="색깔" color></range>
+    <range name="saturation" title="포화도" color></range>
+    <range name="lightness" title="밝기" color></range>
+  </div>
+
+  <div class="ui__stats">
+    <div class="stats" name="cube-size">
+      <i>큐브:</i><b>3x3x3</b>
+    </div>
+    <div class="stats" name="total-solves">
+      <i>총 해결수:</i><b>-</b>
+    </div>
+    <div class="stats" name="best-time">
+      <i>최고 기록:</i><b>-</b>
+    </div>
+    <div class="stats" name="worst-time">
+      <i>최저 기록:</i><b>-</b>
+    </div>
+    <div class="stats" name="average-5">
+      <i>평균 5:</i><b>-</b>
+    </div>
+    <div class="stats" name="average-12">
+      <i>평균 12:</i><b>-</b>
+    </div>
+    <div class="stats" name="average-25">
+      <i>평균 25:</i><b>-</b>
+    </div>
+  </div>
+
+  <div class="ui__buttons">
+    <button class="btn btn--bl btn--stats">
+      <icon trophy></icon>
+    </button>
+    <button class="btn btn--br btn--prefs">
+      <icon settings></icon>
+    </button>
+    <button class="btn btn--bl btn--back">
+      <icon back></icon>
+    </button>
+    <button class="btn btn--br btn--theme">
+      <icon theme></icon>
+    </button>
+    <button class="btn btn--br btn--reset">
+      <icon reset></icon>
+    </button>
+  </div>
+
+</div>
